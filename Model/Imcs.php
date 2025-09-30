@@ -9,8 +9,8 @@ use Model\Connection;
 class Imcs {
     private $db; 
 
-    public function __construct() {
-        $this->db = Connection::getInstance();
+    public function __construct(Imcs $imcsModel) {
+        $this->imcsModel = $imcsModel;
     }
 
     public function createImc($weight, $height, $result) {
