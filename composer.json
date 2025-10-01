@@ -10,12 +10,11 @@
         },
          "files": [
             "Config/configuration.php"
+        ],
+        "classmap": [
+            "Controller/"
         ]
     },
-    
-    "classmap": [
-        "Controller/"
-    ],
     "minimum-stability": "dev",
     "require": {
         "php": ">= 8.0",
@@ -25,4 +24,3 @@
         "phpunit/phpunit": "12"
     }
 }
-    
